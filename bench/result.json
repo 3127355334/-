@@ -1,0 +1,41 @@
+[
+  {
+    "threads": 200,
+    "duration_s": 30,
+    "samples": 37914,
+    "tps": 1137.2,
+    "avg_rt_ms": 146.08,
+    "p95_rt_ms": 409.0,
+    "error_rate": 0.0,
+    "orders_created": 37901,
+    "db_innodb_rows_insert_per_sec": 1136.8,
+    "db_com_insert_per_sec": 1136.8,
+    "db_threads_connected": 12
+  },
+  {
+    "threads": 500,
+    "duration_s": 30,
+    "samples": 37167,
+    "tps": 1109.1,
+    "avg_rt_ms": 374.34,
+    "p95_rt_ms": 849.0,
+    "error_rate": 0.0,
+    "orders_created": 37000,
+    "db_innodb_rows_insert_per_sec": 1104.1,
+    "db_com_insert_per_sec": 1104.1,
+    "db_threads_connected": 12
+  },
+  {
+    "threads": 1000,
+    "duration_s": 30,
+    "samples": 43491,
+    "tps": 1285.3,
+    "avg_rt_ms": 650.62,
+    "p95_rt_ms": 1054.0,
+    "error_rate": 0.0,
+    "orders_created": 43303,
+    "db_innodb_rows_insert_per_sec": 1279.7,
+    "db_com_insert_per_sec": 1279.7,
+    "db_threads_connected": 14
+  }
+]

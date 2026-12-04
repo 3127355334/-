@@ -49,7 +49,15 @@ curl -X POST "http://127.0.0.1:8080/seckill/reset?goodsId=1&stock=1000000"
 python bench/run_bench.py
 ```
 
-压测结果见 `bench/result.json` 与 `bench/REPORT.md`（本机实测，环境与口径写在其中）。
+### 本机实测结果（2026-12-04，JMeter 与被测服务同机）
+
+| 并发 | 样本数 | TPS | 平均 RT | P95 | 错误率 | 订单数 | MySQL 写入行/秒 |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 200 | 37914 | 1137 | 146 ms | 409 ms | 0% | 37901 | 1136.8 |
+| 500 | 37167 | 1109 | 374 ms | 849 ms | 0% | 37000 | 1104.1 |
+| 1000 | 43491 | 1285 | 651 ms | 1054 ms | 0% | 43303 | 1279.7 |
+
+详细环境与口径见 `bench/REPORT.md`；JSON 见 `bench/result.json`。
 
 ## 说明
 
