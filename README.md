@@ -63,3 +63,8 @@ python bench/run_bench.py
 
 - 本项目为学习/求职作品，参考了上述 MIT 项目并重写核心链路；不包含参考项目的任何原始代码。
 - `guest/guest` 仅用于本地 RabbitMQ 默认账号，生产请使用独立账号并开启 TLS。
+
+## 同仓库其他项目
+
+- exam-system/：在线考试与智能组卷平台（Spring Boot 3 + Spring Security/JWT + MyBatis-Plus + MySQL + Redis + RabbitMQ + Redisson），
+  含组卷、开考（Redis 试卷快照）、交卷防重（Redisson + 唯一索引）、RabbitMQ 异步判卷、成绩查询；启动后自动初始化账号与示例题。
