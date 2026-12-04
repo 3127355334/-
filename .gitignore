@@ -1,0 +1,6 @@
+target/
+*.log
+*.jtl
+jmeter-report/
+.idea/
+*.iml
